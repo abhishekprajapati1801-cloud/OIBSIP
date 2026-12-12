@@ -1,0 +1,38 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font: 1rem/1.6 system-ui, sans-serif; }
+h1, h2, h3, p { margin: 0 0 .75em; }
+h1, h2, h3 { line-height: 1.08; }
+a { color: inherit; text-underline-offset: .24em; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #337fe1; outline-offset: 4px; }
+.wrap { width: min(100% - 2rem, 70rem); margin-inline: auto; }
+.grid { display: grid; gap: 1.25rem; }
+.eyebrow { font-size: .76rem; font-weight: 750; letter-spacing: .15em; text-transform: uppercase; }
+nav { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1.5rem; padding-block: .75rem; }
+nav ul { display: flex; flex-wrap: wrap; gap: .45rem 1.1rem; list-style: none; padding: 0; margin: 0; }
+nav a { text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+.button { display: inline-block; padding: .7rem 1.15rem; border-radius: .4rem; text-decoration: none; font-weight: 700; }
+section[id], footer[id] { scroll-margin-top: 7rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { background: #f7f1e6; color: #30251b; }
+header { position: sticky; top: 0; z-index: 1; background: #f7f1e6; border-bottom: 1px solid #d9cdb8; }
+.brand { font: bold 1.45rem Georgia, serif; }
+.hero { grid-template-columns: 1.1fr .9fr; align-items: center; gap: clamp(1.5rem, 6vw, 5rem); padding-block: clamp(2.5rem, 7vw, 6rem); }
+h1, h2, h3 { font-family: Georgia, serif; }
+h1 { font-size: clamp(3rem, 7vw, 6rem); letter-spacing: -.065em; margin-bottom: .3em; }
+h2 { font-size: clamp(2rem, 4vw, 3.1rem); letter-spacing: -.035em; }
+h3 { font-size: 1.55rem; }
+.intro { max-width: 30rem; font-size: 1.15rem; margin-bottom: 1.5rem; }
+.button { background: #8a3821; color: #fff7e9; }
+.button:hover { background: #6d2c1b; }
+.hero img { display: block; width: 100%; aspect-ratio: 4 / 5; max-height: 31rem; object-fit: cover; border-radius: .5rem; }
+.roasts, .approach, footer { padding-block: clamp(2.5rem, 6vw, 5rem); }
+.roasts { background: #eae2cf; }
+.cards { grid-template-columns: repeat(3, 1fr); }
+article { border-top: 3px solid #8a3821; background: #f7f1e6; padding: 1.4rem; }
+article p:last-child { margin-bottom: 0; }
+.approach p { max-width: 38rem; }
+footer { background: #323e2e; color: #fff7e9; }
+@media (max-width: 42rem) { .hero, .cards { grid-template-columns: 1fr; } }
+
