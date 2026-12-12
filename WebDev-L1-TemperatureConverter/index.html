@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Convert between Celsius, Fahrenheit, and Kelvin.">
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="converter.js" defer></script>
+</head>
+<body>
+<main>
+  <h1>Temperature converter</h1>
+  <p>Convert a temperature to Celsius, Fahrenheit, and Kelvin.</p>
+  <form novalidate>
+    <div class="grid inputs">
+      <div><label for="temperature">Temperature</label><input id="temperature" type="number" step="any" placeholder="e.g. 25" required aria-describedby="error"></div>
+      <div><label for="unit">Input unit</label><select id="unit"><option value="C">Celsius (°C)</option><option value="F">Fahrenheit (°F)</option><option value="K">Kelvin (K)</option></select></div>
+    </div>
+    <p class="error" id="error" aria-live="polite"></p>
+    <button type="submit">Convert</button>
+  </form>
+  <section aria-labelledby="results-label">
+    <h2 id="results-label">Results</h2>
+    <dl class="grid results" aria-live="polite" aria-atomic="true">
+      <div><dt>Celsius</dt><dd><span id="celsius">—</span> °C</dd></div>
+      <div><dt>Fahrenheit</dt><dd><span id="fahrenheit">—</span> °F</dd></div>
+      <div><dt>Kelvin</dt><dd><span id="kelvin">—</span> K</dd></div>
+    </dl>
+  </section>
+</main>
+</body>
+</html>
+
